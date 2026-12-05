@@ -1,2 +1,32 @@
 # arefe_Management
-Customer Management System using C Sharp
+سیستم مدیریت مشتریان (Customer Management)
+
+این پروژه با زبان برنامه‌نویسی C# و محیط Visual Studio توسعه داده شده است.
+
+امکانات برنامه
+
+- ورود به سیستم
+- داشبورد مدیریت
+- ثبت مشتری جدید
+- نمایش لیست مشتریان
+- ویرایش اطلاعات مشتری
+- حذف مشتری
+- جستجوی مشتریان
+
+تکنولوژی‌های استفاده شده
+
+- C#
+- Windows Forms
+- SQLite
+- Visual Studio
+
+اطلاعات ورود
+
+- نام کاربری: admin
+- رمز عبور: 1234
+
+نحوه اجرا
+
+پروژه را در Visual Studio باز کرده، پکیج Microsoft.Data.Sqlite را نصب کنید و با کلید F5 اجرا کنید.
+
+نام پروژه: arefe_Management
